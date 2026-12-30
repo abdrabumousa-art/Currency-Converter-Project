@@ -1,0 +1,11 @@
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\bin\Debug\Data\2026-12-01.json
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\bin\Debug\Data\2026-12-02.json
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\bin\Debug\Data\2026-12-03.json
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\bin\Debug\Data\2026-12-04.json
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\bin\Debug\Data\2026-12-05.json
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\bin\Debug\Jade.exe
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\bin\Debug\Jade.pdb
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\obj\Debug\Jade.csproj.AssemblyReference.cache
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\obj\Debug\Jade.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\obj\Debug\Jade.exe
+C:\Users\MSI\Downloads\مجلد جديد\برمجة نظري\01_Jade\obj\Debug\Jade.pdb
